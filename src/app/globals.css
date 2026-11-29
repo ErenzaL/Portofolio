@@ -1,0 +1,353 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ tokens --
+   ERENZA design system. White canvas, black type, one accent used sparingly. */
+@theme {
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f5f5f5;
+  --color-ink: #171717;
+  --color-muted: #737373;
+  --color-dark: #111111;
+  --color-line: #e5e5e5;
+  --color-line-dark: #2a2a2a;
+  --color-accent: #b95337;
+  --color-accent-soft: #f6e9e5;
+
+  /* Latin glyphs come from the editorial fonts; Hangul falls back to Noto Sans KR. */
+  --font-sans: var(--font-instrument), var(--font-noto-kr), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-instrument), var(--font-noto-kr), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-plex-mono), var(--font-noto-kr), ui-monospace, "SFMono-Regular", monospace;
+
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+:root {
+  --header-h: 64px;
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  scroll-padding-top: calc(var(--header-h) + 8px);
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+body {
+  background: var(--color-canvas);
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Korean: break between words, not inside them; no synthetic italics; looser
+   tracking than the tight Latin display headings. */
+:lang(ko) {
+  word-break: keep-all;
+}
+:lang(ko) em,
+:lang(ko) .italic {
+  font-style: normal;
+}
+:lang(ko) h1,
+:lang(ko) h2,
+:lang(ko) h3 {
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+/* Long Indonesian words must never push a layout wider than the screen. */
+body {
+  overflow-wrap: break-word;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin, quiet scrollbars inside project windows. */
+.scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4d4 transparent;
+}
+
+/* ---------------------------------------------------------------- motion --
+   Hero entrance: short and non-blocking. Everything is visible without JS
+   and with reduced motion. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes letter-up {
+  from {
+    transform: translateY(105%);
+  }
+}
+@keyframes window-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+}
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim-rise {
+    animation: rise-in 0.7s var(--ease-out-quart) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .anim-fade {
+    animation: fade-in 0.8s ease-out both;
+    animation-delay: var(--d, 0ms);
+  }
+  .anim-letter {
+    display: inline-block;
+    animation: letter-up 0.9s var(--ease-out-quart) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .anim-window {
+    animation: window-in 0.42s var(--ease-out-quart) both;
+  }
+  .anim-overlay {
+    animation: overlay-in 0.3s ease-out both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .anim-window,
+  .anim-overlay {
+    animation: fade-in 0.15s ease-out both;
+  }
+}
+
+/* -------------------------------------------------------------- folders -- */
+.folder {
+  perspective: 1200px;
+}
+.folder__doc,
+.folder__flap {
+  transition:
+    transform 0.5s var(--ease-out-quart),
+    box-shadow 0.5s var(--ease-out-quart);
+}
+.folder__flap {
+  transform-origin: 50% 100%;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .folder:hover .folder__doc,
+  .folder:focus-visible .folder__doc {
+    transform: translateY(-14px) rotate(-2.5deg);
+  }
+  .folder:hover .folder__flap,
+  .folder:focus-visible .folder__flap {
+    transform: rotateX(-9deg);
+    box-shadow: 0 18px 30px -18px rgb(17 17 17 / 0.28);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .folder[data-opening="true"] .folder__doc {
+    transform: translateY(-34px) rotate(-1deg) scale(1.02);
+  }
+  .folder[data-opening="true"] .folder__flap {
+    transform: rotateX(-28deg);
+  }
+}
+
+/* ----------------------------------------------------------------- hero -- */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "intro" "actions" "char" "details";
+  row-gap: 1.75rem;
+  padding: 2rem 1.25rem 3rem;
+}
+/* The decorative name sits behind the character at every size. A thin white
+   "sticker" outline (like the mini characters) keeps the black blazer from
+   merging into the black letters; the laptop covers the letters. */
+.hero-character {
+  filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff);
+}
+/* Small screens: the laptop fades into the page instead of ending in a hard cut. */
+@media (max-width: 1023px) {
+  .hero-character {
+    -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent);
+    mask-image: linear-gradient(to bottom, #000 84%, transparent);
+  }
+}
+@media (min-width: 640px) {
+  .hero-grid {
+    padding-inline: 2rem;
+  }
+}
+@media (min-width: 1024px) {
+  .hero-grid {
+    --cw: clamp(360px, 37vw, 560px);
+    grid-template-columns: minmax(0, 1fr) var(--cw) minmax(0, 1fr);
+    /* the last row keeps the left column clear of the decorative name */
+    grid-template-rows: minmax(1rem, 0.5fr) auto auto minmax(calc(clamp(7rem, 16.5vw, 17.5rem) * 0.78 + 3vh), 1fr);
+    grid-template-areas:
+      ".       char ."
+      "intro   char details"
+      "actions char details"
+      ".       char .";
+    column-gap: 2.5rem;
+    row-gap: 2rem;
+    height: calc(min(100svh, 1040px) - var(--header-h));
+    min-height: 640px;
+    padding: 0 2rem;
+  }
+}
+
+/* -------------------------------------------------------------- toolkit --
+   Category deck: a fanned stack on desktop, a snap-scrolling row on mobile. */
+/* Mobile: only the front card is shown under the tab row. */
+.toolkit-card {
+  position: relative;
+  cursor: pointer;
+  border-radius: 22px;
+  outline-offset: 4px;
+  transition:
+    translate 0.55s var(--ease-out-quart),
+    rotate 0.55s var(--ease-out-quart),
+    scale 0.55s var(--ease-out-quart),
+    opacity 0.5s ease,
+    transform 0.8s var(--ease-out-quart);
+}
+.toolkit-card__inner {
+  position: relative;
+  display: flex;
+  height: 100%;
+  min-height: 300px;
+  flex-direction: column;
+  border-radius: 22px;
+  background: #fff;
+  padding: 1.9rem 1.6rem 1.6rem;
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.85);
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.25s ease-out;
+}
+.toolkit-card[data-active="false"] {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .toolkit-deck {
+    display: block;
+    height: 500px;
+    overflow: visible;
+    padding: 0;
+  }
+  .toolkit-card,
+  .toolkit-card[data-active="false"] {
+    display: block;
+    position: absolute;
+    inset: 66px 84px 0 0;
+    z-index: calc(10 - var(--o));
+    translate: calc(var(--o) * 26px) calc(var(--o) * -22px);
+    rotate: calc(var(--o) * 3deg);
+    scale: calc(1 - var(--o) * 0.03);
+  }
+  .toolkit-card[data-active="false"] .toolkit-card__inner {
+    filter: brightness(calc(1 - var(--o) * 0.1));
+  }
+  .toolkit-card[data-active="false"]:hover {
+    translate: calc(var(--o) * 26px + 8px) calc(var(--o) * -22px - 12px);
+  }
+}
+@keyframes key-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .toolkit[data-inview="false"] .toolkit-card {
+    opacity: 0;
+    transform: translateY(70px) rotate(-4deg);
+  }
+  .toolkit[data-inview="true"][data-settled="false"] .toolkit-card {
+    transition-delay: calc(var(--i) * 90ms), calc(var(--i) * 90ms), calc(var(--i) * 90ms), calc(var(--i) * 90ms), calc(var(--i) * 90ms);
+  }
+  .toolkit-key {
+    animation: key-in 0.45s var(--ease-out-quart) both;
+    animation-delay: calc(var(--k) * 35ms);
+  }
+  .toolkit[data-inview="false"] .toolkit-key {
+    animation-play-state: paused;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toolkit-card,
+  .toolkit-card__inner {
+    transition: none;
+  }
+}
+
+/* Entrance animations play once per session (see EntranceGate). */
+html[data-entrance="done"] .anim-rise,
+html[data-entrance="done"] .anim-fade,
+html[data-entrance="done"] .anim-letter {
+  animation: none;
+}
+
+/* ------------------------------------------------------- portfolio guide -- */
+@keyframes guide-pop {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+}
+@keyframes guide-msg {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes guide-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  30% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guide-panel {
+    transform-origin: 100% 100%;
+    animation: guide-pop 0.28s var(--ease-out-quart) both;
+  }
+  .guide-msg {
+    animation: guide-msg 0.32s var(--ease-out-quart) both;
+  }
+  .guide-dot {
+    animation: guide-dot 1s ease-in-out infinite;
+  }
+}
