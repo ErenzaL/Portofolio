@@ -7,7 +7,7 @@ import EntranceGate from "@/components/site/EntranceGate";
 import SiteHeader from "@/components/site/SiteHeader";
 import { routing, type Locale } from "@/i18n/routing";
 import { getGuideData } from "@/lib/i18n/guide";
-import { localeAlternates, ogLocale, SITE_URL } from "@/lib/i18n/seo";
+import { localeAlternates, ogLocale, SITE_TITLE, SITE_URL } from "@/lib/i18n/seo";
 import { fontVariables } from "../fonts";
 import "../globals.css";
 
@@ -18,13 +18,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) return {};
-  const t = await getTranslations({ locale, namespace: "meta" });
   return {
     metadataBase: new URL(SITE_URL),
-    title: t("title"),
-    description: t("description"),
+    title: SITE_TITLE,
     alternates: localeAlternates(locale),
-    openGraph: { title: t("ogTitle"), description: t("description"), type: "website", url: `/${locale}`, ...ogLocale(locale) },
+    openGraph: { title: SITE_TITLE, type: "website", url: `/${locale}`, ...ogLocale(locale) },
+    twitter: { card: "summary", title: SITE_TITLE },
   };
 }
 

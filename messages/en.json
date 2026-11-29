@@ -1,10 +1,4 @@
 {
-  "meta": {
-    "title": "Erenza — AI & Big Data Engineering Undergraduate",
-    "description": "Portfolio of Erenza, an AI & Big Data undergraduate at Soonchunhyang University building multilingual AI systems, computer vision projects and data-driven tools.",
-    "ogTitle": "Erenza — Interactive Engineering Portfolio",
-    "projectTitle": "{title} — Erenza"
-  },
   "nav": {
     "home": "Home",
     "about": "About",

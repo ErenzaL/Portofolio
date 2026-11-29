@@ -15,6 +15,12 @@ function siteUrl() {
 }
 export const SITE_URL = siteUrl().replace(/\/$/, "");
 
+/**
+ * The one title used everywhere: browser tab, og:title and twitter:title.
+ * Link previews (KakaoTalk, WhatsApp, X, …) show only this — no description or subtitle is set.
+ */
+export const SITE_TITLE = "erenza-portfolio";
+
 const OG_LOCALE: Record<Locale, string> = { en: "en_US", id: "id_ID", ko: "ko_KR" };
 
 /** Canonical + hreflang alternates (incl. x-default → English) for a locale-less path. */

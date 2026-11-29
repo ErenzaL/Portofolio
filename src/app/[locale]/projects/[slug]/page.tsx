@@ -8,7 +8,7 @@ import { ArrowLeft } from "@/components/ui/icons";
 import { Link } from "@/i18n/navigation";
 import { LOCALES, type Locale } from "@/i18n/routing";
 import { getProject, getProjects } from "@/lib/i18n/content";
-import { localeAlternates, ogLocale } from "@/lib/i18n/seo";
+import { localeAlternates, ogLocale, SITE_TITLE } from "@/lib/i18n/seo";
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
@@ -20,18 +20,16 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale, slug } = (await params) as { locale: Locale; slug: string };
   const p = await getProject(locale, slug);
   if (!p) return {};
-  const t = await getTranslations({ locale, namespace: "meta" });
   return {
-    title: t("projectTitle", { title: p.title }),
-    description: p.subtitle,
+    title: SITE_TITLE,
     alternates: localeAlternates(locale, `/projects/${slug}`),
     openGraph: {
-      title: p.title,
-      description: p.subtitle,
+      title: SITE_TITLE,
       url: `/${locale}/projects/${slug}`,
       images: [{ url: p.cover.src, width: p.cover.width, height: p.cover.height, alt: p.cover.alt }],
       ...ogLocale(locale),
     },
+    twitter: { card: "summary", title: SITE_TITLE },
   };
 }
 

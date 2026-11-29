@@ -1,10 +1,4 @@
 {
-  "meta": {
-    "title": "Erenza — Mahasiswa Teknik AI & Big Data",
-    "description": "Portofolio Erenza, mahasiswa AI & Big Data di Soonchunhyang University yang membangun sistem AI multibahasa, proyek computer vision, dan alat berbasis data.",
-    "ogTitle": "Erenza — Portofolio Rekayasa Interaktif",
-    "projectTitle": "{title} — Erenza"
-  },
   "nav": {
     "home": "Beranda",
     "about": "Tentang",
