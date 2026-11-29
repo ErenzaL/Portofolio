@@ -1,0 +1,214 @@
+{
+ "/assets/about/campus.webp": {
+  "width": 745,
+  "height": 439
+ },
+ "/assets/about/global-supporter.webp": {
+  "width": 600,
+  "height": 800
+ },
+ "/assets/about/portrait.webp": {
+  "width": 600,
+  "height": 800
+ },
+ "/assets/chibi/celebrating.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/coding.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/coffee.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/laptop.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/reading.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/running.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/traveling.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/chibi/waving.webp": {
+  "width": 560,
+  "height": 560
+ },
+ "/assets/projects/benext/desktop-2.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/benext/desktop.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/benext/mobile.webp": {
+  "width": 1170,
+  "height": 1992
+ },
+ "/assets/projects/electricity/cover.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/electricity/pipeline-original.webp": {
+  "width": 800,
+  "height": 237
+ },
+ "/assets/projects/har/cover.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/industrial-ai/flow-original.webp": {
+  "width": 800,
+  "height": 415
+ },
+ "/assets/projects/meogeobojo/desktop.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/meogeobojo/mobile.webp": {
+  "width": 1170,
+  "height": 1992
+ },
+ "/assets/projects/reposture/app.webp": {
+  "width": 1280,
+  "height": 806
+ },
+ "/assets/projects/reposture/cover.webp": {
+  "width": 720,
+  "height": 542
+ },
+ "/assets/projects/reposture/diagram-classifier.webp": {
+  "width": 427,
+  "height": 461
+ },
+ "/assets/projects/reposture/diagram-conv.webp": {
+  "width": 483,
+  "height": 458
+ },
+ "/assets/projects/reposture/diagram-residual.webp": {
+  "width": 308,
+  "height": 468
+ },
+ "/assets/projects/reposture/illustration.webp": {
+  "width": 800,
+  "height": 433
+ },
+ "/assets/projects/reposture/sample-bad.webp": {
+  "width": 480,
+  "height": 276
+ },
+ "/assets/projects/reposture/sample-good.webp": {
+  "width": 480,
+  "height": 282
+ },
+ "/assets/projects/reposture/skeleton-bad.webp": {
+  "width": 384,
+  "height": 288
+ },
+ "/assets/projects/reposture/skeleton-good.webp": {
+  "width": 384,
+  "height": 288
+ },
+ "/assets/projects/reposture/skeleton-samples.webp": {
+  "width": 1600,
+  "height": 856
+ },
+ "/assets/projects/sch-hub/ai-office-visa-desk.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/sch-hub/ai-office.webp": {
+  "width": 1600,
+  "height": 1000
+ },
+ "/assets/projects/sch-hub/announcement-translated.webp": {
+  "width": 1600,
+  "height": 833
+ },
+ "/assets/projects/sch-hub/chat-answer.webp": {
+  "width": 1600,
+  "height": 811
+ },
+ "/assets/projects/sch-hub/home.webp": {
+  "width": 1600,
+  "height": 833
+ },
+ "/assets/projects/sch-hub/knowledge-center.webp": {
+  "width": 1600,
+  "height": 656
+ },
+ "/assets/projects/sch-hub/mobile.webp": {
+  "width": 1170,
+  "height": 1992
+ },
+ "/assets/projects/sch-hub/monitoring.webp": {
+  "width": 1360,
+  "height": 900
+ },
+ "/assets/projects/sch-hub/translation-approved.webp": {
+  "width": 1360,
+  "height": 900
+ },
+ "/assets/projects/sch-hub/translation-review.webp": {
+  "width": 1360,
+  "height": 900
+ },
+ "/assets/projects/tableau/crop-bump.webp": {
+  "width": 656,
+  "height": 560
+ },
+ "/assets/projects/tableau/crop-filters.webp": {
+  "width": 256,
+  "height": 640
+ },
+ "/assets/projects/tableau/crop-map.webp": {
+  "width": 576,
+  "height": 430
+ },
+ "/assets/projects/tableau/crop-ranking.webp": {
+  "width": 688,
+  "height": 310
+ },
+ "/assets/projects/tableau/crop-student-visas.webp": {
+  "width": 736,
+  "height": 260
+ },
+ "/assets/projects/tableau/crop-visa-share.webp": {
+  "width": 576,
+  "height": 160
+ },
+ "/assets/projects/tableau/dashboard.webp": {
+  "width": 800,
+  "height": 500
+ },
+ "/assets/projects/ucf-crime/anomaly-example.webp": {
+  "width": 1280,
+  "height": 628
+ },
+ "/assets/projects/ucf-crime/cover.webp": {
+  "width": 640,
+  "height": 800
+ },
+ "/assets/projects/ucf-crime/dashboard.webp": {
+  "width": 1280,
+  "height": 800
+ },
+ "/assets/projects/ucf-crime/normal-example.webp": {
+  "width": 1280,
+  "height": 628
+ },
+ "/assets/projects/ucf-crime/roc-curves.webp": {
+  "width": 462,
+  "height": 347
+ }
+}
