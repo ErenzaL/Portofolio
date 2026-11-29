@@ -1,0 +1,41 @@
+{
+  "name": "erenza-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test:e2e": "playwright test",
+    "frames": "python3 scripts/process_frames.py --video \"../Character Profile/main.mp4\" --out public/character",
+    "assets": "python3 scripts/build_portfolio_assets.py --pdf \"$PORTFOLIO_PDF\" --chibi \"$CHIBI_DIR\" --shots assets-src/screenshots",
+    "i18n:extract": "tsx scripts/i18n.ts extract",
+    "i18n:check": "tsx scripts/i18n.ts check",
+    "prebuild": "tsx scripts/i18n.ts check",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "elkjs": "^0.12.2",
+    "next": "^16.4.6",
+    "next-intl": "^4.16.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "shiki": "^4.6.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "5.9"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

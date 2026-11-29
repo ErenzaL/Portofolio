@@ -1,0 +1,48 @@
+# --- dependencies & build output ---
+node_modules/
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# --- caches, test output, OS files ---
+.cache/
+.eslintcache
+test-results/
+playwright-report/
+blob-report/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+
+# --- environment files (secrets); the documented template is committed ---
+.env*
+!.env.example
+
+# --- local AI tool configuration ---
+.claude/settings.local.json
+
+# --- private material: never commit ---
+docs/internal/
+references/
+*.pdf
+*.docx
+
+# --- raw preprocessing inputs/outputs (regenerable; not needed by the site) ---
+# Source screenshots and generated cover PNGs used by scripts/build_portfolio_assets.py.
+# The optimized WebP files the site serves live in public/assets/ and ARE committed.
+assets-src/
+# Original character video and frame extraction output (frames in public/character/ are committed).
+*.mp4
+*.mov
+scripts/similarity.npy
+
+# --- one-off dev helpers ---
+.shots.mjs
+.dbg.mjs
