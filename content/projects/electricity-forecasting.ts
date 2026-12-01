@@ -3,7 +3,7 @@ import type { Project } from "../types";
 
 export const electricity: Project = {
   slug: "electricity-forecasting",
-  index: "06",
+  index: "07",
   title: "Building Electricity Forecasting",
   subtitle: "Predicting power consumption from building type, weather and time",
   summary: "Feature engineering and model comparison for the DACON 2025 power-consumption competition, ending in a stacking ensemble with 6.24% SMAPE.",

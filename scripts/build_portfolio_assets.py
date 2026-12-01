@@ -76,6 +76,16 @@ SHOTS = {
     "pdf_meogeobojo_conditions_ios.png": "projects/meogeobojo/conditions-ios.webp",
     # Missions tab, screenshot supplied by the author from her signed-in account (browser bar cropped).
     "live_meogeobojo_missions.png": "projects/meogeobojo/missions.webp",
+    # Dully: real screenshots from the author's Dully portfolio deck.
+    "dully_desktop.png": "projects/dully/desktop.webp",
+    "dully_reminder.png": "projects/dully/reminder.webp",
+    "dully_calendar-chat.png": "projects/dully/calendar-chat.webp",
+    "dully_calendar-confirm.png": "projects/dully/calendar-confirm.webp",
+    "dully_memory-chat.png": "projects/dully/memory-chat.webp",
+    "dully_memory-list.png": "projects/dully/memory-list.webp",
+    "dully_tasks-chat.png": "projects/dully/tasks-chat.webp",
+    "dully_tasks-panel.png": "projects/dully/tasks-panel.webp",
+    "dully_settings.png": "projects/dully/settings.webp",
     "live_benext_desktop.png": "projects/benext/desktop.webp",
     "live_benext_desktop_2.png": "projects/benext/desktop-2.webp",
     "live_benext_mobile.png": "projects/benext/mobile.webp",

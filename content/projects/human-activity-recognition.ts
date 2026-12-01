@@ -3,7 +3,7 @@ import type { Project } from "../types";
 
 export const har: Project = {
   slug: "human-activity-recognition",
-  index: "07",
+  index: "08",
   title: "Human Activity Recognition",
   subtitle: "Recognising six everyday activities from smartphone motion sensors",
   summary: "Statistical, peak and change-point features from 24 people’s motion signals, a subject-wise evaluation and a soft-voting ensemble with 92.0% test accuracy.",

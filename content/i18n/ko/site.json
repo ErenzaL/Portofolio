@@ -173,5 +173,7 @@
   "journey/8/when": "현재",
   "journey/8/title": "여전히 배우는 중",
   "journey/8/where": "다음 챕터",
-  "journey/8/body": "수업 하나, 인턴십 하나, 대화 하나씩 차근차근 쌓아 가며 다국어 AI 시스템, 산업 AI, 데이터 기반 의사결정 지원 분야로 성장하고 있습니다."
+  "journey/8/body": "수업 하나, 인턴십 하나, 대화 하나씩 차근차근 쌓아 가며 다국어 AI 시스템, 산업 AI, 데이터 기반 의사결정 지원 분야로 성장하고 있습니다.",
+  "skills/llm/items/8/label": "LLM 도구 호출",
+  "skills/app/items/9/label": "Tauri / Rust"
 }

@@ -8,7 +8,7 @@ const dashboard = img(
 
 export const tableau: Project = {
   slug: "tableau-visualization",
-  index: "08",
+  index: "09",
   title: "Foreign Residents in Korea",
   subtitle: "An interactive Tableau dashboard on nationality and visa trends, 2021–2026",
   summary: "Five connected views — ranking, map, rank changes, visa shares and student visas — that let you move from one question about Korea's foreign population to the next.",

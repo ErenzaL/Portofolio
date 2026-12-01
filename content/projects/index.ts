@@ -1,5 +1,6 @@
 import type { Category, Project, ProjectCard } from "../types";
 import { benext } from "./benext";
+import { dully } from "./dully";
 import { electricity } from "./electricity-forecasting";
 import { har } from "./human-activity-recognition";
 import { industrialAi } from "./industrial-ai-monitoring";
@@ -10,7 +11,7 @@ import { tableau } from "./tableau-visualization";
 import { ucfCrime } from "./ucf-crime";
 
 /** Display order on the homepage. To add a project, create its file and add it here. */
-export const projects: Project[] = [schHub, meogeobojo, benext, ucfCrime, reposture, electricity, har, tableau, industrialAi];
+export const projects: Project[] = [schHub, meogeobojo, benext, dully, ucfCrime, reposture, electricity, har, tableau, industrialAi];
 
 export const projectCards: ProjectCard[] = projects.map(({ slug, index, title, subtitle, categories, status, featured, tone, highlight, type, cover, preview }) => ({
   slug,

@@ -3,7 +3,7 @@ import type { Project } from "../types";
 
 export const industrialAi: Project = {
   slug: "industrial-ai-monitoring",
-  index: "09",
+  index: "10",
   title: "Thermal Safety Monitoring",
   subtitle: "Early-stage design of an AI-assisted thermal-camera monitoring system",
   summary: "Internship planning work: a timestamped thermal-data pipeline with proposed ROI detection, normal-pattern anomaly detection, risk scoring and alerts.",

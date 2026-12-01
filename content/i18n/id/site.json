@@ -173,5 +173,7 @@
   "journey/8/when": "Sekarang",
   "journey/8/title": "Terus belajar",
   "journey/8/where": "Babak berikutnya",
-  "journey/8/body": "Terus berkembang di bidang sistem AI multibahasa, AI industri, dan pendukung keputusan berbasis data — satu mata kuliah, satu magang, dan satu percakapan demi satu."
+  "journey/8/body": "Terus berkembang di bidang sistem AI multibahasa, AI industri, dan pendukung keputusan berbasis data — satu mata kuliah, satu magang, dan satu percakapan demi satu.",
+  "skills/llm/items/8/label": "Pemanggilan alat LLM",
+  "skills/app/items/9/label": "Tauri / Rust"
 }

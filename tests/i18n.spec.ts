@@ -6,6 +6,7 @@ const SLUGS = [
   "sch-international-student-hub",
   "meogeobojo",
   "benext",
+  "dully",
   "ucf-crime",
   "reposture",
   "electricity-forecasting",
@@ -188,7 +189,7 @@ test.describe("mobile", () => {
 test.describe("layout in every language", () => {
   test("no horizontal overflow on the homepage and case studies", async ({ page }) => {
     for (const locale of LOCALES)
-      for (const path of ["", "/projects/sch-international-student-hub", "/projects/tableau-visualization", "/projects/meogeobojo"]) {
+      for (const path of ["", "/projects/sch-international-student-hub", "/projects/tableau-visualization", "/projects/meogeobojo", "/projects/dully"]) {
         await page.goto(`/${locale}${path}`);
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         expect(overflow, `${locale}${path}`).toBeLessThanOrEqual(0);
@@ -198,7 +199,7 @@ test.describe("layout in every language", () => {
   test("diagrams have no overlapping nodes or labels in any language", async ({ page, isMobile }) => {
     test.skip(isMobile, "phones use the stacked layout");
     for (const locale of LOCALES)
-      for (const slug of ["sch-international-student-hub", "meogeobojo", "ucf-crime", "reposture", "industrial-ai-monitoring", "tableau-visualization"]) {
+      for (const slug of ["sch-international-student-hub", "meogeobojo", "dully", "ucf-crime", "reposture", "industrial-ai-monitoring", "tableau-visualization"]) {
         await page.goto(`/${locale}/projects/${slug}`);
         for (const fig of await page.locator("[data-diagram-width]").all()) {
           const r = await fig.evaluate((f) => {

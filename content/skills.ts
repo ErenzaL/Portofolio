@@ -24,6 +24,7 @@ const UCF = "ucf-crime";
 const REP = "reposture";
 const ELEC = "electricity-forecasting";
 const HAR = "human-activity-recognition";
+const DUL = "dully";
 
 export const skills: SkillGroup[] = [
   {
@@ -32,8 +33,8 @@ export const skills: SkillGroup[] = [
     tone: "olive",
     blurb: "Cleaning, querying and visualising data — the base layer under every project.",
     items: [
-      { label: "Python", projects: [SCH, UCF, REP, ELEC, HAR] },
-      { label: "SQL", projects: [SCH, MEO] },
+      { label: "Python", projects: [SCH, DUL, UCF, REP, ELEC, HAR] },
+      { label: "SQL", projects: [SCH, MEO, DUL] },
       { label: "R", projects: [] },
       { label: "pandas", projects: [UCF, ELEC, HAR] },
       { label: "NumPy", projects: [UCF] },
@@ -70,10 +71,11 @@ export const skills: SkillGroup[] = [
       { label: "Multilingual embeddings", projects: [SCH] },
       { label: "Hybrid retrieval", projects: [SCH] },
       { label: "Cross-encoder reranking", projects: [SCH] },
-      { label: "Prompt engineering", projects: [SCH] },
-      { label: "Gemini API", projects: [SCH, MEO] },
+      { label: "Prompt engineering", projects: [SCH, DUL] },
+      { label: "Gemini API", projects: [SCH, MEO, DUL] },
       { label: "TranslateGemma 12B", projects: [SCH] },
       { label: "pgvector", projects: [SCH] },
+      { label: "LLM tool calling", projects: [DUL] },
     ],
   },
   {
@@ -82,15 +84,16 @@ export const skills: SkillGroup[] = [
     tone: "navy",
     blurb: "Turning models into things people can use — APIs, web and mobile apps, deployment.",
     items: [
-      { label: "FastAPI", projects: [SCH] },
+      { label: "FastAPI", projects: [SCH, DUL] },
       { label: "Next.js", projects: [SCH] },
       { label: "Flutter", projects: [MEO] },
-      { label: "React", projects: [MEO] },
+      { label: "React", projects: [MEO, DUL] },
       { label: "Supabase / PostgreSQL", projects: [SCH, MEO] },
-      { label: "REST APIs", projects: [SCH, MEO] },
+      { label: "REST APIs", projects: [SCH, MEO, DUL] },
       { label: "Render", projects: [SCH, MEO] },
-      { label: "Git", projects: [SCH, MEO, UCF, REP, ELEC, HAR] },
-      { label: "GitHub", projects: [SCH, MEO, UCF, REP, ELEC, HAR] },
+      { label: "Git", projects: [SCH, MEO, DUL, UCF, REP, ELEC, HAR] },
+      { label: "GitHub", projects: [SCH, MEO, DUL, UCF, REP, ELEC, HAR] },
+      { label: "Tauri / Rust", projects: [DUL] },
     ],
   },
 ];

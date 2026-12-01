@@ -3,7 +3,7 @@ import type { Project } from "../types";
 
 export const ucfCrime: Project = {
   slug: "ucf-crime",
-  index: "04",
+  index: "05",
   title: "UCF-Crime Anomaly Detection",
   subtitle: "Weakly supervised anomaly detection on long CCTV videos",
   summary: "A multiple-instance learning pipeline that scores 32 segments per video and highlights where something abnormal probably happens.",

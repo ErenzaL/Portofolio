@@ -86,7 +86,7 @@ test.describe("project folders and windows", () => {
     await expect(folder(page, "ucf-crime")).toBeVisible();
     await expect(folder(page, SLUG)).toHaveCount(0);
     await page.getByRole("button", { name: /All projects/ }).click();
-    await expect(page.locator("[data-folder]")).toHaveCount(9);
+    await expect(page.locator("[data-folder]")).toHaveCount(10);
   });
 });
 
@@ -237,7 +237,7 @@ test.describe("toolkit", () => {
     await expect(toolkit.getByRole("tab", { name: /LLM & Retrieval/ })).toHaveAttribute("aria-selected", "true");
     await toolkit.getByRole("button", { name: /Gemini API/ }).click();
     const inspector = toolkit.locator("[aria-live=polite]").filter({ hasText: "Gemini API" });
-    await expect(inspector.getByRole("link")).toHaveCount(2);
+    await expect(inspector.getByRole("link")).toHaveCount(3);
     const link = inspector.getByRole("link", { name: /Meogeobojo/ });
     await link.click();
     await expect(page.getByRole("dialog")).toBeVisible();

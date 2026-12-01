@@ -3,7 +3,7 @@ import type { Project } from "../types";
 
 export const reposture: Project = {
   slug: "reposture",
-  index: "05",
+  index: "06",
   title: "RE:POSTURE",
   subtitle: "Real-time posture feedback from a laptop webcam",
   summary: "Webcam frames become 13-point skeletons, a ResNet50 classifier labels them Good or Bad, and the app nudges you when bad posture lasts too long.",
