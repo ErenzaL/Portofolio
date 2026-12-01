@@ -71,13 +71,45 @@
   "width": 800,
   "height": 415
  },
+ "/assets/projects/meogeobojo/chat-ios.webp": {
+  "width": 603,
+  "height": 1311
+ },
+ "/assets/projects/meogeobojo/conditions-ios.webp": {
+  "width": 1206,
+  "height": 2622
+ },
  "/assets/projects/meogeobojo/desktop.webp": {
   "width": 1600,
   "height": 1000
  },
+ "/assets/projects/meogeobojo/detail.webp": {
+  "width": 1600,
+  "height": 840
+ },
+ "/assets/projects/meogeobojo/filters.webp": {
+  "width": 1600,
+  "height": 1075
+ },
+ "/assets/projects/meogeobojo/game.webp": {
+  "width": 1600,
+  "height": 747
+ },
+ "/assets/projects/meogeobojo/map.webp": {
+  "width": 1600,
+  "height": 1075
+ },
+ "/assets/projects/meogeobojo/missions.webp": {
+  "width": 1600,
+  "height": 882
+ },
  "/assets/projects/meogeobojo/mobile.webp": {
   "width": 1170,
   "height": 1992
+ },
+ "/assets/projects/meogeobojo/recommendation.webp": {
+  "width": 1600,
+  "height": 2200
  },
  "/assets/projects/reposture/app.webp": {
   "width": 1280,

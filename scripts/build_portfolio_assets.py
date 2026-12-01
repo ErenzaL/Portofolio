@@ -66,6 +66,16 @@ SHOTS = {
     "live_schhub_mobile.png": "projects/sch-hub/mobile.webp",
     "live_meogeobojo_desktop.png": "projects/meogeobojo/desktop.webp",
     "live_meogeobojo_mobile.png": "projects/meogeobojo/mobile.webp",
+    "live_meogeobojo_filters.png": "projects/meogeobojo/filters.webp",
+    "live_meogeobojo_recommendation.png": "projects/meogeobojo/recommendation.webp",
+    "live_meogeobojo_detail.png": "projects/meogeobojo/detail.webp",  # cropped above third-party review texts
+    "live_meogeobojo_map.png": "projects/meogeobojo/map.webp",
+    # From the author's own service-introduction deck (real captures: web and iOS simulator).
+    "pdf_meogeobojo_game.png": "projects/meogeobojo/game.webp",
+    "pdf_meogeobojo_chat_ios.png": "projects/meogeobojo/chat-ios.webp",
+    "pdf_meogeobojo_conditions_ios.png": "projects/meogeobojo/conditions-ios.webp",
+    # Missions tab, screenshot supplied by the author from her signed-in account (browser bar cropped).
+    "live_meogeobojo_missions.png": "projects/meogeobojo/missions.webp",
     "live_benext_desktop.png": "projects/benext/desktop.webp",
     "live_benext_desktop_2.png": "projects/benext/desktop-2.webp",
     "live_benext_mobile.png": "projects/benext/mobile.webp",

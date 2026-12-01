@@ -18,11 +18,16 @@ export default function FeatureShowcase({
       {items.map((f, i) => (
         <div key={f.title} className="grid items-start gap-6 md:grid-cols-[1.3fr_1fr] md:gap-10">
           {f.image && (
-            <div className={`overflow-hidden rounded-xl border border-line bg-white p-2 ${i % 2 ? "md:order-2" : ""}`}>
+            <div
+              className={`overflow-hidden rounded-xl border border-line bg-white p-2 ${i % 2 ? "md:order-2" : ""} ${
+                // portrait phone screenshots stay phone-sized instead of filling the column
+                f.image.height > f.image.width ? "w-full max-w-[280px] justify-self-center" : ""
+              }`}
+            >
               <Image src={f.image.src} width={f.image.width} height={f.image.height} alt={f.image.alt} sizes="(max-width: 767px) 100vw, 560px" className="h-auto w-full rounded-md" />
             </div>
           )}
-          <div className={i % 2 ? "md:order-1" : ""}>
+          <div className={!f.image ? "md:col-span-2 md:max-w-[70ch]" : i % 2 ? "md:order-1" : ""}>
             <p className="tabular font-mono text-[11px] tracking-[0.04em] text-accent uppercase">{f.kicker ?? `F${String(i + 1).padStart(2, "0")}`}</p>
             <h4 className="mt-1 text-[22px] leading-tight font-semibold tracking-[-0.02em] text-ink">{f.title}</h4>
             {f.question && (
