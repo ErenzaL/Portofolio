@@ -12,4 +12,9 @@ export const achievements = [
     event: "2026 Transmedia Book Review Contest — Card News category",
     date: "Nov 26, 2026",
   },
+  {
+    title: "Global Korea Scholarship (GKS-UIC) Scholar",
+    event: "NIIED, Government of the Republic of Korea",
+    date: "Since 2023",
+  },
 ];

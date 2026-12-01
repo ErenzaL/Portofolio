@@ -196,5 +196,8 @@
   "talktrail/points/3": "**피드백은 대화가 끝난 뒤에** — 대화를 마치면 Tutor Mode에서 잘한 점, 내가 쓴 문장을 더 자연스럽게 다듬은 표현, 유용한 표현을 보여 주고, 다음 세션으로 이어지는 Learning Card를 만듭니다.",
   "talktrail/video/caption": "출품 시 함께 제출한 소개 영상입니다 (한국어, 약 11분).",
   "profile/exploring/4": "대규모 언어 모델(LLM)",
-  "profile/exploring/5": "온디바이스 AI"
+  "profile/exploring/5": "온디바이스 AI",
+  "achievements/2/title": "정부초청 외국인 장학생 (GKS-UIC)",
+  "achievements/2/event": "국립국제교육원(NIIED), 대한민국 정부",
+  "achievements/2/date": "2023년 선발"
 }
