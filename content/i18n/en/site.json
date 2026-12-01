@@ -180,5 +180,19 @@
   "journey/8/when": "Now",
   "journey/8/title": "Still learning",
   "journey/8/where": "Next chapter",
-  "journey/8/body": "Growing into multilingual AI systems, industrial AI and data-driven decision support — one course, one internship and one conversation at a time."
+  "journey/8/body": "Growing into multilingual AI systems, industrial AI and data-driven decision support — one course, one internship and one conversation at a time.",
+  "talktrail/kicker": "Competition entry",
+  "talktrail/badge": "Under review",
+  "talktrail/title": "TalkTrail",
+  "talktrail/subtitle": "AI conversation practice that feels like talking with a friend",
+  "talktrail/event": "2026 SCH AI Foreign-Language Learning Method Contest",
+  "talktrail/organiser": "Center for Teaching & Learning, Soonchunhyang University",
+  "talktrail/role": "Team lead · team of two",
+  "talktrail/date": "Submitted Nov 2026",
+  "talktrail/body": "Many students study English for years and still freeze in a real conversation — not for lack of knowledge, but for lack of chances to speak without pressure. TalkTrail is our answer: a structured prompt that turns a generative-AI chat into a patient conversation partner, and it works on a free ChatGPT account.",
+  "talktrail/points/0": "**Set up once** — target and feedback language, goals, confidence, session length, text or voice, hints and feedback timing, all in one onboarding form.",
+  "talktrail/points/1": "**Real conversation first** — mostly relaxed talk with a familiar partner, some everyday situations and occasional role-play. The partner shares opinions and stories instead of firing interview questions.",
+  "talktrail/points/2": "**Hints that keep the answer yours** — an idea first, then sentence starters with blanks to fill in.",
+  "talktrail/points/3": "**Feedback after, not during** — finish the conversation to get Tutor Mode: what went well, natural rewrites of your own sentences and useful expressions, plus a Learning Card that carries into the next session.",
+  "talktrail/video/caption": "Our explainer video, submitted with the entry (in Korean, about 11 minutes)."
 }

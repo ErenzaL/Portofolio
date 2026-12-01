@@ -109,7 +109,9 @@
     "titleA": "Orang, bahasa",
     "titleB": "&",
     "titleC": "komunitas.",
-    "mentoring": "Program mentoring"
+    "mentoring": "Program mentoring",
+    "videoTitle": "{title} — video penjelasan",
+    "openDrive": "Buka di Google Drive"
   },
   "contact": {
     "label": "Kontak",

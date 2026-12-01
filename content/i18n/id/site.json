@@ -180,5 +180,19 @@
   "skills/llm/items/9/label": "Memori semantik (embedding)",
   "skills/llm/items/10/label": "Groq API",
   "skills/app/items/10/label": "SQLite",
-  "skills/app/items/11/label": "Google OAuth"
+  "skills/app/items/11/label": "Google OAuth",
+  "talktrail/kicker": "Karya lomba",
+  "talktrail/badge": "Sedang dinilai",
+  "talktrail/title": "TalkTrail",
+  "talktrail/subtitle": "Latihan percakapan dengan AI yang terasa seperti mengobrol dengan teman",
+  "talktrail/event": "Lomba Metode Belajar Bahasa Asing dengan AI SCH 2026",
+  "talktrail/organiser": "Center for Teaching & Learning, Soonchunhyang University",
+  "talktrail/role": "Ketua tim · tim berdua",
+  "talktrail/date": "Dikirim Nov 2026",
+  "talktrail/body": "Banyak mahasiswa belajar bahasa Inggris bertahun-tahun tetapi tetap kaku saat benar-benar bercakap — bukan karena kurang pengetahuan, melainkan kurang kesempatan berbicara tanpa tekanan. TalkTrail adalah jawaban kami: prompt terstruktur yang mengubah chat AI generatif menjadi teman bicara yang sabar, dan bisa dipakai dengan akun ChatGPT gratis.",
+  "talktrail/points/0": "**Atur sekali saja** — bahasa target dan bahasa umpan balik, tujuan, rasa percaya diri, durasi sesi, teks atau suara, serta cara hint dan umpan balik, semuanya dalam satu formulir onboarding.",
+  "talktrail/points/1": "**Percakapan nyata lebih dulu** — sebagian besar obrolan santai dengan teman bicara yang akrab, ditambah situasi sehari-hari dan sesekali role-play. Teman bicara ikut berbagi pendapat dan cerita, bukan sekadar memberondong pertanyaan.",
+  "talktrail/points/2": "**Hint yang tetap membiarkan jawabannya milikmu** — ide lebih dulu, lalu awal kalimat dengan bagian kosong untuk diisi.",
+  "talktrail/points/3": "**Umpan balik setelahnya, bukan di tengah percakapan** — akhiri percakapan untuk membuka Tutor Mode: hal yang sudah baik, versi lebih alami dari kalimatmu sendiri, dan ungkapan berguna, plus Learning Card yang dibawa ke sesi berikutnya.",
+  "talktrail/video/caption": "Video penjelasan yang kami kirim bersama karya ini (bahasa Korea, sekitar 11 menit)."
 }

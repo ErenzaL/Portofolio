@@ -109,7 +109,9 @@
     "titleA": "People, language",
     "titleB": "&",
     "titleC": "community.",
-    "mentoring": "Mentoring program"
+    "mentoring": "Mentoring program",
+    "videoTitle": "{title} — explainer video",
+    "openDrive": "Open in Google Drive"
   },
   "contact": {
     "label": "Contact",

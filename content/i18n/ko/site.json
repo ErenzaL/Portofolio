@@ -180,5 +180,19 @@
   "skills/llm/items/9/label": "시맨틱 메모리(임베딩)",
   "skills/llm/items/10/label": "Groq API",
   "skills/app/items/10/label": "SQLite",
-  "skills/app/items/11/label": "Google OAuth"
+  "skills/app/items/11/label": "Google OAuth",
+  "talktrail/kicker": "공모전 출품작",
+  "talktrail/badge": "심사 중",
+  "talktrail/title": "TalkTrail",
+  "talktrail/subtitle": "친구와 이야기하듯 연습하는 AI 회화 학습법",
+  "talktrail/event": "2026학년도 SCH AI 활용 외국어 학습법 공모전",
+  "talktrail/organiser": "순천향대학교 교수학습지원센터",
+  "talktrail/role": "대표 학생 · 2인 팀",
+  "talktrail/date": "2026년 11월 제출",
+  "talktrail/body": "많은 학생이 영어를 몇 년이나 공부하고도 실제 대화에서는 말문이 막힙니다. 지식이 부족해서가 아니라, 부담 없이 말해 볼 기회가 부족하기 때문입니다. TalkTrail은 그에 대한 저희의 답입니다. 생성형 AI 채팅을 인내심 있는 대화 상대로 바꾸는 구조화된 프롬프트이며, 무료 ChatGPT 계정에서도 사용할 수 있습니다.",
+  "talktrail/points/0": "**한 번만 설정** — 학습 언어와 피드백 언어, 목표, 회화 자신감, 학습 길이, 텍스트·음성, 힌트와 피드백 방식을 하나의 온보딩 폼에서 정합니다.",
+  "talktrail/points/1": "**실제 대화가 먼저** — 대부분은 익숙한 상대와의 편안한 대화이고, 일상 상황 연습과 가끔의 역할극이 섞입니다. 상대는 인터뷰처럼 질문만 하지 않고 자기 의견과 경험도 나눕니다.",
+  "talktrail/points/2": "**답은 내가 만드는 힌트** — 먼저 아이디어를, 그다음 빈칸이 있는 문장 틀을 보여 줍니다.",
+  "talktrail/points/3": "**피드백은 대화가 끝난 뒤에** — 대화를 마치면 Tutor Mode에서 잘한 점, 내가 쓴 문장을 더 자연스럽게 다듬은 표현, 유용한 표현을 보여 주고, 다음 세션으로 이어지는 Learning Card를 만듭니다.",
+  "talktrail/video/caption": "출품 시 함께 제출한 소개 영상입니다 (한국어, 약 11분)."
 }

@@ -109,7 +109,9 @@
     "titleA": "사람, 언어",
     "titleB": "그리고",
     "titleC": "공동체.",
-    "mentoring": "멘토링 프로그램"
+    "mentoring": "멘토링 프로그램",
+    "videoTitle": "{title} — 소개 영상",
+    "openDrive": "Google Drive에서 열기"
   },
   "contact": {
     "label": "연락처",
