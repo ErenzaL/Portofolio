@@ -8,7 +8,7 @@ export const profile = {
   greeting: "Hi, I am",
   role: "AI & Big Data Engineering Undergraduate",
   intro: "Learning to build intelligent systems that turn complex data into meaningful, real-world solutions.",
-  exploring: ["Multilingual AI systems", "Computer vision", "Industrial AI", "Data-driven decision support"],
+  exploring: ["Multilingual AI systems", "Computer vision", "Industrial AI", "Data-driven decision support", "Large language models (LLMs)", "On-device AI"],
   basedIn: "South Korea",
   origin: "Indonesia",
   study: { school: "Soonchunhyang University", program: "AI & Big Data", years: "2024–2028" },

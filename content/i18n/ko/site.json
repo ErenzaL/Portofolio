@@ -194,5 +194,7 @@
   "talktrail/points/1": "**실제 대화가 먼저** — 대부분은 익숙한 상대와의 편안한 대화이고, 일상 상황 연습과 가끔의 역할극이 섞입니다. 상대는 인터뷰처럼 질문만 하지 않고 자기 의견과 경험도 나눕니다.",
   "talktrail/points/2": "**답은 내가 만드는 힌트** — 먼저 아이디어를, 그다음 빈칸이 있는 문장 틀을 보여 줍니다.",
   "talktrail/points/3": "**피드백은 대화가 끝난 뒤에** — 대화를 마치면 Tutor Mode에서 잘한 점, 내가 쓴 문장을 더 자연스럽게 다듬은 표현, 유용한 표현을 보여 주고, 다음 세션으로 이어지는 Learning Card를 만듭니다.",
-  "talktrail/video/caption": "출품 시 함께 제출한 소개 영상입니다 (한국어, 약 11분)."
+  "talktrail/video/caption": "출품 시 함께 제출한 소개 영상입니다 (한국어, 약 11분).",
+  "profile/exploring/4": "대규모 언어 모델(LLM)",
+  "profile/exploring/5": "온디바이스 AI"
 }
