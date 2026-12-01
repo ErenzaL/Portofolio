@@ -13,7 +13,7 @@ import { ucfCrime } from "./ucf-crime";
 /** Display order on the homepage. To add a project, create its file and add it here. */
 export const projects: Project[] = [schHub, meogeobojo, benext, dully, ucfCrime, reposture, electricity, har, tableau, industrialAi];
 
-export const projectCards: ProjectCard[] = projects.map(({ slug, index, title, subtitle, categories, status, featured, tone, highlight, type, cover, preview }) => ({
+export const projectCards: ProjectCard[] = projects.map(({ slug, index, title, subtitle, categories, status, featured, tone, highlight, type, cover, preview, mascot }) => ({
   slug,
   index,
   title,
@@ -26,6 +26,7 @@ export const projectCards: ProjectCard[] = projects.map(({ slug, index, title, s
   type,
   cover,
   preview,
+  mascot,
 }));
 
 export function getProject(slug: string): Project | undefined {

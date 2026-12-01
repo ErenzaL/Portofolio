@@ -17,6 +17,8 @@ export const dully: Project = {
   stack: ["Tauri 2", "Rust (objc2, EventKit)", "React 19", "TypeScript", "Python", "FastAPI", "SQLite", "Gemini / Groq", "Gemini embeddings", "Google OAuth"],
   links: [{ kind: "github", label: "GitHub", href: "https://github.com/ErenzaL/personal-ai-assistant" }],
   cover: img("/assets/projects/dully/desktop.webp", "Dully on a Mac desktop: the chat panel open above the duck mascot in the bottom-right corner, proposing a calendar event"),
+  preview: img("/assets/projects/dully/folder-bg.webp", "The Dully chat panel on a Mac desktop"),
+  mascot: img("/assets/projects/dully/mascot.webp", "Dully, a duck mascot in a pink blazer holding a laptop"),
   completeness: "core",
   sections: [
     {

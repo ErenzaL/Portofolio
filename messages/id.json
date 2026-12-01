@@ -48,7 +48,8 @@
     "open": "Buka proyek {index}: {title}",
     "archiveKicker": "Arsip · GitHub",
     "archiveTitle": "Eksperimen dan tugas kuliah lainnya",
-    "archiveBody": "Notebook, latihan Kaggle, dan repositori latihan di github.com/ErenzaL"
+    "archiveBody": "Notebook, latihan Kaggle, dan repositori latihan di github.com/ErenzaL",
+    "mascotHi": "Hai! Aku {name} 👋"
   },
   "categories": {
     "ai-llm": "AI & LLM",

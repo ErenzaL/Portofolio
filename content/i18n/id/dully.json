@@ -165,5 +165,7 @@
   "sections/future-work/blocks/1/items/0": "**Native function calling** — menggantikan panggilan pemilihan alat yang terpisah",
   "sections/future-work/blocks/1/items/1": "**Build bertanda tangan dan ternotarisasi** — agar macOS mempertahankan izin setelah pembaruan",
   "sections/future-work/blocks/1/items/2": "**Webview yang diperkuat** — menambahkan Content Security Policy ke antarmuka",
-  "sections/future-work/blocks/1/items/3": "**Di luar macOS** — dukungan Windows; jalur penyimpanan sudah lintas platform"
+  "sections/future-work/blocks/1/items/3": "**Di luar macOS** — dukungan Windows; jalur penyimpanan sudah lintas platform",
+  "preview/alt": "Panel chat Dully di desktop Mac",
+  "mascot/alt": "Dully, maskot bebek berblazer merah muda yang memegang laptop"
 }

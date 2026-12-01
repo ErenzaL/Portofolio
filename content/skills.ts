@@ -42,6 +42,7 @@ export const skills: SkillGroup[] = [
       { label: "Excel", projects: [] },
       { label: "Tableau", projects: ["tableau-visualization"] },
       { label: "Power BI", projects: [] },
+      { label: "TypeScript", projects: [DUL] },
     ],
   },
   {
@@ -65,7 +66,7 @@ export const skills: SkillGroup[] = [
     id: "llm",
     group: "LLM & Retrieval",
     tone: "terracotta",
-    blurb: "Retrieval-augmented generation that answers from verified sources, across languages.",
+    blurb: "Retrieval-augmented generation, tool-using assistants and long-term memory — grounded in verified data.",
     items: [
       { label: "RAG", projects: [SCH] },
       { label: "Multilingual embeddings", projects: [SCH] },
@@ -76,13 +77,15 @@ export const skills: SkillGroup[] = [
       { label: "TranslateGemma 12B", projects: [SCH] },
       { label: "pgvector", projects: [SCH] },
       { label: "LLM tool calling", projects: [DUL] },
+      { label: "Semantic memory (embeddings)", projects: [DUL] },
+      { label: "Groq API", projects: [DUL] },
     ],
   },
   {
     id: "app",
     group: "Application Development",
     tone: "navy",
-    blurb: "Turning models into things people can use — APIs, web and mobile apps, deployment.",
+    blurb: "Turning models into things people can use — APIs, web, mobile and desktop apps, deployment.",
     items: [
       { label: "FastAPI", projects: [SCH, DUL] },
       { label: "Next.js", projects: [SCH] },
@@ -94,6 +97,8 @@ export const skills: SkillGroup[] = [
       { label: "Git", projects: [SCH, MEO, DUL, UCF, REP, ELEC, HAR] },
       { label: "GitHub", projects: [SCH, MEO, DUL, UCF, REP, ELEC, HAR] },
       { label: "Tauri / Rust", projects: [DUL] },
+      { label: "SQLite", projects: [DUL] },
+      { label: "Google OAuth", projects: [DUL] },
     ],
   },
 ];

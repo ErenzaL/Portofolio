@@ -7,6 +7,8 @@
   "type": "Personal project",
   "links/0/label": "GitHub",
   "cover/alt": "Dully on a Mac desktop: the chat panel open above the duck mascot in the bottom-right corner, proposing a calendar event",
+  "preview/alt": "The Dully chat panel on a Mac desktop",
+  "mascot/alt": "Dully, a duck mascot in a pink blazer holding a laptop",
   "sections/overview/blocks/0/paragraphs/0": "Dully is the assistant I built for myself and use every day. A small duck mascot waits in the bottom-right corner of my Mac; one click opens a chat panel where I ask about my day, book events, manage tasks and read email in plain language. Everything runs on my own Mac — only the text needed to answer a question is sent to the language model.",
   "sections/overview/blocks/1/items/0/label": "Assistant tools",
   "sections/overview/blocks/1/items/0/context": "Tasks, calendar and Gmail tools the model can call",

@@ -245,7 +245,7 @@ export interface CaseSection {
 /** What a project folder needs — the homepage sends only this to the browser. */
 export type ProjectCard = Pick<
   Project,
-  "slug" | "index" | "title" | "subtitle" | "categories" | "status" | "featured" | "tone" | "highlight" | "type" | "cover" | "preview"
+  "slug" | "index" | "title" | "subtitle" | "categories" | "status" | "featured" | "tone" | "highlight" | "type" | "cover" | "preview" | "mascot"
 >;
 
 export interface Project {
@@ -270,6 +270,8 @@ export interface Project {
   cover: Img;
   /** Small image that peeks out of the folder. Defaults to the cover. */
   preview?: Img;
+  /** Optional transparent character that lives inside the folder (idle motion, pops up on hover). */
+  mascot?: Img;
   /** Content completeness — drives the handoff checklist, never shown publicly. */
   completeness: "draft" | "core" | "complete";
   sections: CaseSection[];

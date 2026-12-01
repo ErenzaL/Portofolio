@@ -78,6 +78,18 @@ export default function ProjectFolder({ project, featured = false }: { project: 
             sizes={featured ? "(max-width: 767px) 90vw, 45vw" : "(max-width: 767px) 90vw, 30vw"}
             className="object-cover object-top"
           />
+          {project.mascot && (
+            <>
+              {/* the character lives inside the folder: half hidden behind the front flap, breathing and swaying,
+                  and it pops up to say hi when the folder is hovered or focused */}
+              <span className="folder__mascot pointer-events-none absolute bottom-[-10%] left-[27%] h-[92%]">
+                <Image src={project.mascot.src} alt="" width={project.mascot.width} height={project.mascot.height} sizes="200px" className="folder__mascot-img h-full w-auto" />
+              </span>
+              <span className="folder__hi absolute top-[9%] left-[50%] rounded-full rounded-bl-[4px] bg-white px-2.5 py-1 text-[11px] font-medium whitespace-nowrap text-ink shadow-[0_4px_12px_rgb(17_17_17/0.18)]">
+                {t("projects.mascotHi", { name: project.title })}
+              </span>
+            </>
+          )}
         </span>
       </span>
 

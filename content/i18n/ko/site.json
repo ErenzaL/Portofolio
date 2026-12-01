@@ -123,7 +123,7 @@
   "skills/ml/items/7/label": "시계열 예측",
   "skills/ml/items/8/label": "이상 탐지",
   "skills/llm/group": "LLM·검색",
-  "skills/llm/blurb": "검증된 출처를 바탕으로 여러 언어로 답하는 검색 증강 생성(RAG)",
+  "skills/llm/blurb": "검증된 데이터에 근거한 검색 증강 생성, 도구를 쓰는 비서, 장기 메모리.",
   "skills/llm/items/0/label": "RAG",
   "skills/llm/items/1/label": "다국어 임베딩",
   "skills/llm/items/2/label": "하이브리드 검색",
@@ -133,7 +133,7 @@
   "skills/llm/items/6/label": "TranslateGemma 12B",
   "skills/llm/items/7/label": "pgvector",
   "skills/app/group": "애플리케이션 개발",
-  "skills/app/blurb": "모델을 사람들이 실제로 쓸 수 있는 서비스로 — API, 웹·모바일 앱, 배포",
+  "skills/app/blurb": "모델을 사람이 쓸 수 있는 것으로 — API, 웹·모바일·데스크톱 앱, 배포.",
   "skills/app/items/0/label": "FastAPI",
   "skills/app/items/1/label": "Next.js",
   "skills/app/items/2/label": "Flutter",
@@ -175,5 +175,10 @@
   "journey/8/where": "다음 챕터",
   "journey/8/body": "수업 하나, 인턴십 하나, 대화 하나씩 차근차근 쌓아 가며 다국어 AI 시스템, 산업 AI, 데이터 기반 의사결정 지원 분야로 성장하고 있습니다.",
   "skills/llm/items/8/label": "LLM 도구 호출",
-  "skills/app/items/9/label": "Tauri / Rust"
+  "skills/app/items/9/label": "Tauri / Rust",
+  "skills/data/items/9/label": "TypeScript",
+  "skills/llm/items/9/label": "시맨틱 메모리(임베딩)",
+  "skills/llm/items/10/label": "Groq API",
+  "skills/app/items/10/label": "SQLite",
+  "skills/app/items/11/label": "Google OAuth"
 }

@@ -165,5 +165,7 @@
   "sections/future-work/blocks/1/items/0": "**네이티브 함수 호출** — 별도의 도구 선택 호출 대체",
   "sections/future-work/blocks/1/items/1": "**서명·공증된 빌드** — 업데이트 후에도 macOS 권한 유지",
   "sections/future-work/blocks/1/items/2": "**웹뷰 보안 강화** — 인터페이스에 Content Security Policy 추가",
-  "sections/future-work/blocks/1/items/3": "**macOS 너머로** — Windows 지원. 저장 경로는 이미 크로스플랫폼입니다"
+  "sections/future-work/blocks/1/items/3": "**macOS 너머로** — Windows 지원. 저장 경로는 이미 크로스플랫폼입니다",
+  "preview/alt": "Mac 데스크톱의 Dully 채팅 패널",
+  "mascot/alt": "노트북을 든 분홍 재킷 차림의 오리 마스코트 Dully"
 }

@@ -48,7 +48,8 @@
     "open": "프로젝트 {index} 열기: {title}",
     "archiveKicker": "아카이브 · GitHub",
     "archiveTitle": "그 밖의 실험과 수업 과제",
-    "archiveBody": "github.com/ErenzaL의 노트북, Kaggle 실습, 연습용 저장소"
+    "archiveBody": "github.com/ErenzaL의 노트북, Kaggle 실습, 연습용 저장소",
+    "mascotHi": "안녕! 나는 {name}야 👋"
   },
   "categories": {
     "ai-llm": "AI & LLM",

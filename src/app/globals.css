@@ -178,6 +178,68 @@ body {
   }
 }
 
+/* A character living inside a folder (e.g. Dully): grounded with a soft shadow,
+   breathing and swaying while idle, popping up with a hello on hover/focus. */
+.folder__mascot {
+  transform-origin: 50% 100%;
+  transition: translate 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.folder__mascot-img {
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 10px 10px rgb(0 0 0 / 0.38)) drop-shadow(0 0 1px rgb(0 0 0 / 0.25));
+}
+.folder__hi {
+  opacity: 0;
+  transform: translateY(6px) scale(0.85);
+  transform-origin: 0% 100%;
+  transition:
+    opacity 0.25s ease,
+    transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .folder__mascot-img {
+    animation: mascot-idle 3.6s ease-in-out infinite;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .folder:hover .folder__mascot,
+  .folder:focus-visible .folder__mascot {
+    translate: 0 -16%;
+  }
+  .folder:hover .folder__mascot-img,
+  .folder:focus-visible .folder__mascot-img {
+    animation: mascot-hop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 1, mascot-idle 3.6s ease-in-out 0.6s infinite;
+  }
+}
+@media (hover: hover) {
+  .folder:hover .folder__hi,
+  .folder:focus-visible .folder__hi {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition-delay: 0.15s;
+  }
+}
+@keyframes mascot-idle {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1.6deg) scale(1, 1);
+  }
+  50% {
+    transform: translateY(-2.5%) rotate(1.6deg) scale(1.01, 0.995);
+  }
+}
+@keyframes mascot-hop {
+  0% {
+    transform: translateY(0) scale(1.04, 0.94);
+  }
+  45% {
+    transform: translateY(-6%) rotate(-4deg) scale(0.97, 1.04);
+  }
+  100% {
+    transform: translateY(0) rotate(-1.6deg) scale(1, 1);
+  }
+}
+
 /* ----------------------------------------------------------------- hero -- */
 .hero-grid {
   display: grid;

@@ -123,7 +123,7 @@
   "skills/ml/items/7/label": "Peramalan time-series",
   "skills/ml/items/8/label": "Deteksi anomali",
   "skills/llm/group": "LLM & Retrieval",
-  "skills/llm/blurb": "Retrieval-augmented generation yang menjawab berdasarkan sumber terverifikasi, lintas bahasa.",
+  "skills/llm/blurb": "Retrieval-augmented generation, asisten yang memakai alat, dan memori jangka panjang — berdasarkan data yang terverifikasi.",
   "skills/llm/items/0/label": "RAG",
   "skills/llm/items/1/label": "Embedding multibahasa",
   "skills/llm/items/2/label": "Hybrid retrieval",
@@ -133,7 +133,7 @@
   "skills/llm/items/6/label": "TranslateGemma 12B",
   "skills/llm/items/7/label": "pgvector",
   "skills/app/group": "Pengembangan Aplikasi",
-  "skills/app/blurb": "Mengubah model menjadi sesuatu yang bisa dipakai orang — API, aplikasi web dan mobile, hingga deploy.",
+  "skills/app/blurb": "Mengubah model menjadi sesuatu yang bisa dipakai orang — API, aplikasi web, seluler, dan desktop, serta deployment.",
   "skills/app/items/0/label": "FastAPI",
   "skills/app/items/1/label": "Next.js",
   "skills/app/items/2/label": "Flutter",
@@ -175,5 +175,10 @@
   "journey/8/where": "Babak berikutnya",
   "journey/8/body": "Terus berkembang di bidang sistem AI multibahasa, AI industri, dan pendukung keputusan berbasis data — satu mata kuliah, satu magang, dan satu percakapan demi satu.",
   "skills/llm/items/8/label": "Pemanggilan alat LLM",
-  "skills/app/items/9/label": "Tauri / Rust"
+  "skills/app/items/9/label": "Tauri / Rust",
+  "skills/data/items/9/label": "TypeScript",
+  "skills/llm/items/9/label": "Memori semantik (embedding)",
+  "skills/llm/items/10/label": "Groq API",
+  "skills/app/items/10/label": "SQLite",
+  "skills/app/items/11/label": "Google OAuth"
 }

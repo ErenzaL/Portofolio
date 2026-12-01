@@ -31,7 +31,7 @@ export async function getProject(locale: Locale, slug: string): Promise<Project 
 }
 
 export async function getProjectCards(locale: Locale): Promise<ProjectCard[]> {
-  return (await getProjects(locale)).map(({ slug, index, title, subtitle, categories, status, featured, tone, highlight, type, cover, preview }) => ({
+  return (await getProjects(locale)).map(({ slug, index, title, subtitle, categories, status, featured, tone, highlight, type, cover, preview, mascot }) => ({
     slug,
     index,
     title,
@@ -44,5 +44,6 @@ export async function getProjectCards(locale: Locale): Promise<ProjectCard[]> {
     type,
     cover,
     preview,
+    mascot,
   }));
 }

@@ -86,6 +86,9 @@ SHOTS = {
     "dully_tasks-chat.png": "projects/dully/tasks-chat.webp",
     "dully_tasks-panel.png": "projects/dully/tasks-panel.webp",
     "dully_settings.png": "projects/dully/settings.webp",
+    # Folder: desktop scene as background, and the app's own mascot (desktop/src/assets/assistant.png) as an animated layer.
+    "dully_folder_bg.png": "projects/dully/folder-bg.webp",
+    "dully_mascot.png": "projects/dully/mascot.webp",
     "live_benext_desktop.png": "projects/benext/desktop.webp",
     "live_benext_desktop_2.png": "projects/benext/desktop-2.webp",
     "live_benext_mobile.png": "projects/benext/mobile.webp",

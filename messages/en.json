@@ -48,7 +48,8 @@
     "open": "Open project {index}: {title}",
     "archiveKicker": "Archive · GitHub",
     "archiveTitle": "More experiments and coursework",
-    "archiveBody": "Notebooks, Kaggle exercises and practice repositories on github.com/ErenzaL"
+    "archiveBody": "Notebooks, Kaggle exercises and practice repositories on github.com/ErenzaL",
+    "mascotHi": "Hi! I'm {name} 👋"
   },
   "categories": {
     "ai-llm": "AI & LLM",
