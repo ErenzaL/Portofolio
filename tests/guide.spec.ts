@@ -23,7 +23,7 @@ test.describe("portfolio guide", () => {
     await expect(log).toContainText("4.37 / 4.50");
 
     await guide.getByRole("button", { name: "Download the CV." }).click();
-    await expect(log.getByRole("link", { name: /Open CV/ })).toHaveAttribute("href", /drive\.google\.com\/file\/d\/1Z7aQ4G9wlIEmlOnvJcZMggccON296Lvw/);
+    await expect(log.getByRole("link", { name: /Open CV/ })).toHaveAttribute("href", /drive\.google\.com\/drive\/folders\/1SkqI5gcxWDxuTFfCPOxMMeLW97RBop14/);
 
     // a project link opens the project window and tucks the guide away
     await log.getByRole("link", { name: /Open Meogeobojo/ }).click();

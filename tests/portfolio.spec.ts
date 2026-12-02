@@ -21,7 +21,7 @@ test.describe("navigation", () => {
     await expect(page.getByRole("link", { name: "GitHub profile" })).toHaveAttribute("href", "https://github.com/ErenzaL");
     await expect(page.getByRole("link", { name: "LinkedIn profile" })).toHaveAttribute("href", "https://www.linkedin.com/in/erenza/");
     await expect(page.getByRole("link", { name: "Instagram profile" })).toHaveAttribute("href", "https://www.instagram.com/linrenza/");
-    await expect(page.locator("#home").getByRole("link", { name: /View CV/ })).toHaveAttribute("href", /drive\.google\.com\/file\/d\/1Z7aQ4G9wlIEmlOnvJcZMggccON296Lvw/);
+    await expect(page.locator("#home").getByRole("link", { name: /View CV/ })).toHaveAttribute("href", /drive\.google\.com\/drive\/folders\/1SkqI5gcxWDxuTFfCPOxMMeLW97RBop14/);
   });
 });
 

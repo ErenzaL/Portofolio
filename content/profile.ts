@@ -28,7 +28,7 @@ export const profile = {
    */
   cv: {
     // NEXT_PUBLIC_CV_URL overrides the link without a code change (e.g. in Vercel settings).
-    url: (process.env.NEXT_PUBLIC_CV_URL || "https://drive.google.com/file/d/1Z7aQ4G9wlIEmlOnvJcZMggccON296Lvw/view?usp=sharing") as string | null,
+    url: (process.env.NEXT_PUBLIC_CV_URL || "https://drive.google.com/drive/folders/1SkqI5gcxWDxuTFfCPOxMMeLW97RBop14?usp=sharing") as string | null,
     localFallback: null as string | null,
   },
 } as const;
