@@ -97,9 +97,13 @@ test.describe("case-study components", () => {
     await page.goto(`/projects/${SLUG}`);
     // pipeline stepper
     await page.getByRole("tab", { name: /Hybrid search/ }).click();
-    await expect(page.getByRole("tabpanel")).toContainText("multilingual-e5-small");
+    const answering = page.getByRole("tabpanel").filter({ hasText: "Postgres full-text search" });
+    await expect(answering).toContainText("multilingual-e5-small");
     await page.keyboard.press("ArrowRight");
-    await expect(page.getByRole("tabpanel")).toContainText("weighted fusion");
+    await expect(page.getByRole("tabpanel").filter({ hasText: "weighted fusion" })).toHaveCount(1);
+    // indexing pipeline: chunk sizes
+    await page.getByRole("tab", { name: /Chunk/ }).click();
+    await expect(page.getByRole("tabpanel").filter({ hasText: "48 tokens" })).toHaveCount(1);
     // architecture node selection (details are tested in the diagram suite)
     await page.getByRole("button", { name: /^GPU translation worker/ }).click();
     await expect(page.getByText(/never exposed to the internet/).first()).toBeVisible();

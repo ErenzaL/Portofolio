@@ -195,8 +195,10 @@ export type Block =
   | {
       type: "comparison";
       title: string;
+      /** Header of the first column (default: "Model"). */
+      rowLabel?: string;
       /** Each column is one verified metric; rows are models. */
-      columns: { key: string; label: string; better: "higher" | "lower"; unit?: string; format?: "pct" | "fixed3" | "fixed4" }[];
+      columns: { key: string; label: string; better: "higher" | "lower"; unit?: string; format?: "pct" | "fixed2" | "fixed3" | "fixed4" }[];
       rows: { model: string; detail?: string; values: Record<string, number>; highlight?: boolean; note?: string }[];
       chartKey?: string; // column to draw as bars
       caption?: Rich;

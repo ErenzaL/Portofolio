@@ -68,16 +68,16 @@ export function Callout({ tone, title, body }: Extract<Block, { type: "callout" 
 }
 
 /** ModelComparison — compact table + bar chart of verified summary values only. */
-export function ModelComparison({ title, columns, rows, chartKey, caption }: Extract<Block, { type: "comparison" }>) {
+export function ModelComparison({ title, rowLabel, columns, rows, chartKey, caption }: Extract<Block, { type: "comparison" }>) {
   const t = useTranslations("case");
-  const fmt = (v: number, f?: string) => (f === "pct" ? `${(v * 100).toFixed(2).replace(/\.?0+$/, "")}%` : f === "fixed3" ? v.toFixed(3) : v.toFixed(4));
+  const fmt = (v: number, f?: string) => (f === "pct" ? `${(v * 100).toFixed(2).replace(/\.?0+$/, "")}%` : f === "fixed2" ? v.toFixed(2) : f === "fixed3" ? v.toFixed(3) : v.toFixed(4));
   const chartCol = columns.find((c) => c.key === chartKey);
   const best = (key: string) => {
     const col = columns.find((c) => c.key === key)!;
     const vals = rows.map((r) => r.values[key]);
     return col.better === "higher" ? Math.max(...vals) : Math.min(...vals);
   };
-  const max = chartCol ? (chartCol.format === "pct" && chartCol.better === "higher" ? 1 : chartCol.format === "fixed4" ? 1 : Math.ceil(Math.max(...rows.map((r) => r.values[chartCol.key])) * 20) / 20) : 1;
+  const max = chartCol ? (chartCol.format === "pct" && chartCol.better === "higher" ? 1 : chartCol.format === "fixed4" || chartCol.format === "fixed2" ? 1 : Math.ceil(Math.max(...rows.map((r) => r.values[chartCol.key])) * 20) / 20) : 1;
   const ticks = [0, 0.25, 0.5, 0.75, 1].map((t) => t * max);
   return (
     <figure className="max-w-[820px]">
@@ -86,7 +86,7 @@ export function ModelComparison({ title, columns, rows, chartKey, caption }: Ext
         <table className="w-full min-w-[480px] border-collapse text-left text-[14px]">
           <thead>
             <tr className="border-b border-line bg-surface-2 font-mono text-[11px] tracking-[0.05em] text-muted uppercase">
-              <th scope="col" className="px-4 py-3 font-normal">{t("model")}</th>
+              <th scope="col" className="px-4 py-3 font-normal">{rowLabel ?? t("model")}</th>
               {columns.map((c) => (
                 <th key={c.key} scope="col" className="px-4 py-3 text-right font-normal">
                   {c.label} <span className="normal-case">({c.better === "higher" ? t("higherBetter") : t("lowerBetter")})</span>
