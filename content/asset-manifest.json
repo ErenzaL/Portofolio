@@ -51,9 +51,41 @@
   "width": 1600,
   "height": 1000
  },
+ "/assets/projects/benext/followup.webp": {
+  "width": 1600,
+  "height": 739
+ },
  "/assets/projects/benext/mobile.webp": {
   "width": 1170,
   "height": 1992
+ },
+ "/assets/projects/benext/report.webp": {
+  "width": 1600,
+  "height": 2571
+ },
+ "/assets/projects/benext/scoring.webp": {
+  "width": 1600,
+  "height": 1018
+ },
+ "/assets/projects/benext/setup.webp": {
+  "width": 1600,
+  "height": 2196
+ },
+ "/assets/projects/benext/sim-m1.webp": {
+  "width": 1600,
+  "height": 854
+ },
+ "/assets/projects/benext/sim-m2.webp": {
+  "width": 1600,
+  "height": 947
+ },
+ "/assets/projects/benext/sim-m3.webp": {
+  "width": 1600,
+  "height": 1095
+ },
+ "/assets/projects/benext/task.webp": {
+  "width": 1600,
+  "height": 1378
  },
  "/assets/projects/dully/calendar-chat.webp": {
   "width": 792,
