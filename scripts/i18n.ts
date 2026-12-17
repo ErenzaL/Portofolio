@@ -28,6 +28,44 @@ const PROTECTED = [
   "mMiniLM", "Riverpod", "Edge Function", "DACON", "RTX 4070", "Power BI", "DataCamp", "Coursera",
 ];
 
+/**
+ * Keys whose translation is meant to stay identical to English: proper names (companies,
+ * official programme and course titles, the product name), dates written the same way in
+ * the target language, and diagram labels made only of technology names, model acronyms
+ * or terms the translation keeps in English on purpose (e.g. "skeleton", "confidence"
+ * throughout the Indonesian RE:POSTURE page).
+ * Only the "identical to English" and "no Hangul" warnings are skipped, and only while the
+ * translation still equals the English exactly. Every other check still runs.
+ */
+const SAME_AS_ENGLISH: Record<string, Partial<Record<(typeof LOCALES)[number], string[]>>> = {
+  site: {
+    id: [
+      "profile/study/program", "about/highlights/gpa/context", "about/highlights/english/context",
+      "scholarships/0/title", "training/0", "training/2", "experience/0/org", "experience/1/period",
+      "experience/2/org", "skills/ml/group", "journey/0/where", "journey/1/title", "journey/3/title", "journey/5/when",
+    ],
+    ko: ["training/0", "experience/2/org"],
+  },
+  "sch-international-student-hub": {
+    id: [
+      "title", "sections/system-design/blocks/0/nodes/web/detail", "sections/system-design/blocks/0/nodes/db/detail",
+      "sections/implementation/blocks/1/steps/0/detail", "sections/implementation/blocks/3/steps/6/detail",
+    ],
+    ko: ["title", "sections/system-design/blocks/0/nodes/web/detail"],
+  },
+  meogeobojo: { id: ["sections/system-design/blocks/0/nodes/app/detail"] },
+  dully: {
+    id: ["sections/system-design/blocks/0/layers/app/label", "sections/system-design/blocks/0/nodes/caldb/detail"],
+    ko: ["sections/system-design/blocks/0/layers/app/label", "sections/system-design/blocks/0/nodes/caldb/detail"],
+  },
+  "ucf-crime": { id: ["sections/experiments/blocks/0/rows/0/detail"] },
+  reposture: { id: ["sections/system-design/blocks/0/nodes/pose/detail", "sections/system-design/blocks/0/edges/cls>ui/label"] },
+  "human-activity-recognition": {
+    id: ["sections/experiments/blocks/0/rows/3/detail"],
+    ko: ["sections/experiments/blocks/0/rows/3/detail"],
+  },
+};
+
 export function sources(): Record<string, Dict> {
   const out: Record<string, Dict> = { site: collectText(site) };
   for (const p of projects) out[p.slug] = collectText(p);
@@ -83,9 +121,12 @@ export function check(only?: { locale?: string; file?: string }): Issue[] {
         }
         for (const e of checkEntry(locale, text, tr[key])) issues.push({ level: "error", locale, file, key, msg: e });
         const words = text.split(/\s+/).length;
+        if (tr[key] === text && SAME_AS_ENGLISH[file]?.[locale]?.includes(key)) continue;
         if (words >= 4 && tr[key] === text) issues.push({ level: "warn", locale, file, key, msg: "identical to English" });
         if (locale === "ko" && words >= 4 && !/[가-힣]/.test(tr[key])) issues.push({ level: "warn", locale, file, key, msg: "no Hangul" });
       }
+      for (const key of SAME_AS_ENGLISH[file]?.[locale] ?? [])
+        if (!(key in en)) issues.push({ level: "warn", locale, file, key, msg: "SAME_AS_ENGLISH entry for a key that no longer exists" });
       for (const key of Object.keys(tr)) {
         if (key in en) continue;
         // Optional localised screenshot: "<image path>/src": "/assets/…"

@@ -100,9 +100,10 @@
   "achievements/0/title": "1위 (8개 팀 중)",
   "achievements/0/event": "대웅재단 글로벌 장학 프로그램 — 디자인 씽킹",
   "achievements/0/detail": "BeNext, 팀장",
-  "achievements/0/date": "2026년 11월",
+  "achievements/0/date": "2026년 11월 15일",
   "achievements/1/title": "최우수상",
   "achievements/1/event": "2026학년도 SCH AI 활용 외국어 학습법 공모전 — TalkTrail, 팀장",
+  "achievements/1/date": "2026년 12월 4일",
   "achievements/2/title": "우수상",
   "achievements/2/event": "2026 트랜스미디어 북리뷰 공모전 — 카드뉴스 부문",
   "achievements/2/date": "2026년 11월 26일",
@@ -204,6 +205,5 @@
   "profile/exploring/4": "대규모 언어 모델(LLM)",
   "profile/exploring/5": "온디바이스 AI",
   "achievements/3/title": "정부초청 외국인 장학생 (GKS-UIC)",
-  "achievements/3/event": "국립국제교육원(NIIED), 대한민국 정부",
-  "achievements/3/date": "2023년 선발"
+  "achievements/3/event": "국립국제교육원(NIIED), 대한민국 정부"
 }

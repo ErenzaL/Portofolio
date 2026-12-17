@@ -98,11 +98,12 @@
   "experience/4/role": "Mentor Mahasiswa Internasional",
   "experience/4/points/0": "Membimbing mahasiswa internasional baru tentang fasilitas kampus, penyesuaian akademik, kehidupan sehari-hari di Korea, dan adaptasi lintas budaya.",
   "achievements/0/title": "Juara Pertama (1 dari 8 tim)",
-  "achievements/0/event": "Daewoong Foundation Global Scholarship Program — Design Thinking",
+  "achievements/0/event": "Program Beasiswa Global Daewoong Foundation — Design Thinking",
   "achievements/0/detail": "BeNext, ketua tim",
-  "achievements/0/date": "Nov 2026",
+  "achievements/0/date": "15 Nov 2026",
   "achievements/1/title": "Penghargaan Keunggulan Tertinggi (최우수상)",
   "achievements/1/event": "Lomba Metode Belajar Bahasa Asing dengan AI SCH 2026 — TalkTrail, ketua tim",
+  "achievements/1/date": "4 Des 2026",
   "achievements/2/title": "Penghargaan Keunggulan (우수상)",
   "achievements/2/event": "Lomba Ulasan Buku Transmedia 2026 — kategori Card News",
   "achievements/2/date": "26 Nov 2026",
@@ -192,7 +193,7 @@
   "talktrail/title": "TalkTrail",
   "talktrail/subtitle": "Latihan percakapan dengan AI yang terasa seperti mengobrol dengan teman",
   "talktrail/event": "Lomba Metode Belajar Bahasa Asing dengan AI SCH 2026",
-  "talktrail/organiser": "Center for Teaching & Learning, Soonchunhyang University",
+  "talktrail/organiser": "Pusat Pengajaran & Pembelajaran, Soonchunhyang University",
   "talktrail/role": "Ketua tim · tim berdua",
   "talktrail/date": "Dikirim Nov 2026",
   "talktrail/body": "Banyak mahasiswa belajar bahasa Inggris bertahun-tahun tetapi tetap kaku saat benar-benar bercakap — bukan karena kurang pengetahuan, melainkan kurang kesempatan berbicara tanpa tekanan. TalkTrail adalah jawaban kami: prompt terstruktur yang mengubah chat AI generatif menjadi teman bicara yang sabar, dan bisa dipakai dengan akun ChatGPT gratis.",
@@ -204,6 +205,5 @@
   "profile/exploring/4": "Large language model (LLM)",
   "profile/exploring/5": "AI on-device",
   "achievements/3/title": "Penerima Global Korea Scholarship (GKS-UIC)",
-  "achievements/3/event": "NIIED, Pemerintah Republik Korea",
-  "achievements/3/date": "Sejak 2023"
+  "achievements/3/event": "NIIED, Pemerintah Republik Korea"
 }
