@@ -1,11 +1,11 @@
 /**
  * A competition entry shown in "Beyond the code" — deliberately not a project folder
  * and not a Journey milestone. Verified content: the entry form, the submitted method
- * file (TalkTrail.md) and the explainer video. Results are still pending.
+ * file (TalkTrail.md) and the explainer video. Result: 최우수상 (Top Excellence Award).
  */
 export const talktrail = {
   kicker: "Competition entry",
-  badge: "Under review",
+  badge: "Top Excellence Award (최우수상)",
   title: "TalkTrail",
   subtitle: "AI conversation practice that feels like talking with a friend",
   event: "2026 SCH AI Foreign-Language Learning Method Contest",

@@ -6,6 +6,8 @@ export const education = {
   period: "2024–2028 (expected)",
   gpa: { value: "4.37", scale: "4.50" },
   deansList: ["Fall 2024", "Spring 2025", "Fall 2025", "Spring 2026"],
+  /** Year of study for each Dean’s List semester, in the same order as deansList. */
+  deansListYear: ["Year 1, 2nd semester", "Year 2, 1st semester", "Year 2, 2nd semester", "Year 3, 1st semester"],
 };
 
 export const languages = [

@@ -21,7 +21,7 @@ export const about = {
       when: "2024 – now",
       where: "Soonchunhyang University",
       title: "From data to models",
-      body: "I study AI & Big Data — data analysis, machine learning, deep learning and statistics — and build projects to find out what the theory feels like in practice.",
+      body: "Now in my third year, I study AI & Big Data — data analysis, machine learning, deep learning and statistics — and build projects to find out what the theory feels like in practice.",
     },
     {
       id: "support",
@@ -48,6 +48,6 @@ export const about = {
     gpa: { label: "GPA", context: "AI & Big Data, Soonchunhyang University" },
     deans: { label: "Dean’s List", unit: "semesters" },
     korean: { label: "Korean", context: "Highest level of the Test of Proficiency in Korean" },
-    english: { label: "English", context: "Indonesian is my native language" },
+    english: { label: "English", context: "Test of English for International Communication" },
   },
 };

@@ -51,7 +51,7 @@ export default function BeyondCode({ site }: { site: Site }) {
             <p className="flex flex-wrap items-center gap-3 font-mono text-[11px] tracking-[0.04em] text-muted uppercase">
               <span>{tt.kicker}</span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-0.5 text-ink normal-case">
-                <span className="size-1.5 animate-pulse rounded-full motion-reduce:animate-none" style={{ background: TONES.terracotta }} />
+                <span className="size-1.5 rounded-full" style={{ background: TONES.terracotta }} />
                 {tt.badge}
               </span>
             </p>

@@ -84,7 +84,15 @@ export default function About({ site }: { site: Site }) {
         <dl className="mt-20 grid grid-cols-1 border-t border-line sm:grid-cols-2 lg:grid-cols-4">
           {[
             { k: hl.gpa.label, v: `${education.gpa.value}`, unit: ` / ${education.gpa.scale}`, ctx: hl.gpa.context },
-            { k: hl.deans.label, v: `${education.deansList.length}`, unit: ` ${hl.deans.unit}`, ctx: `${education.deansList[0]} – ${education.deansList.at(-1)}` },
+            { k: hl.deans.label, v: `${education.deansList.length}`, unit: ` ${hl.deans.unit}`, ctx: (
+                <ul className="space-y-0.5">
+                  {education.deansList.map((s, i) => (
+                    <li key={s}>
+                      {s} <span className="text-[12px] whitespace-nowrap text-muted/80">· {education.deansListYear[i]}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) },
             { k: hl.korean.label, v: "TOPIK 6", unit: "", ctx: hl.korean.context },
             { k: hl.english.label, v: "TOEIC 910", unit: "", ctx: hl.english.context },
           ].map((h) => (
@@ -93,7 +101,7 @@ export default function About({ site }: { site: Site }) {
               <dd className="mt-2">
                 <span className="tabular font-display text-[40px] leading-none font-medium tracking-[-0.03em] text-ink">{h.v}</span>
                 <span className="text-[15px] text-muted">{h.unit}</span>
-                <p className="mt-2 text-[14px] text-muted">{h.ctx}</p>
+                <div className="mt-2 text-[14px] text-muted">{h.ctx}</div>
               </dd>
             </div>
           ))}
